@@ -2,4 +2,5 @@ import math
 
 def sigmoid(z: float) -> float:
     
-    return 1 / (1+math.exp(-z))
+    result= (1 / (1+math.exp(-z)))
+    return round(result, 4)
