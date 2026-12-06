@@ -1,5 +1,4 @@
 def compressed_col_sparse_matrix(dense_matrix):
-
     vals = []
     for col in zip(*dense_matrix):
         for num in col:

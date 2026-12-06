@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T05:25:43.372Z",
+  "generated_at": "2026-12-06T05:28:27.313Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -257,9 +257,9 @@
       "url": "https://www.deep-ml.com/problems/67",
       "path": "problems/0067-implement-compressed-column-sparse-matrix-format-csc",
       "first_solved_at": "2026-12-06T05:25:42.075Z",
-      "last_pushed_at": "2026-12-06T05:25:42.075Z",
+      "last_pushed_at": "2026-12-06T05:28:26.451Z",
       "language": "python",
-      "lines": 25
+      "lines": 24
     }
   }
 }
