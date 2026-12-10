@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:23:42.399Z",
+  "generated_at": "2026-12-10T02:40:38.158Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -323,6 +323,19 @@
       "path": "math/0001-derivatives-and-gradients",
       "first_solved_at": "2026-12-10T02:23:39.305Z",
       "last_pushed_at": "2026-12-10T02:23:39.305Z"
+    },
+    "problem:84": {
+      "kind": "problem",
+      "id": "84",
+      "title": "Phi Transformation for Polynomial Features",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/84",
+      "path": "problems/0084-phi-transformation-for-polynomial-features",
+      "first_solved_at": "2026-12-10T02:40:34.825Z",
+      "last_pushed_at": "2026-12-10T02:40:34.825Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
