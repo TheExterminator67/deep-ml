@@ -5,6 +5,6 @@ def vector_sum(a: list[int|float], b: list[int|float]) -> list[int|float]:
     for x, y in zip(a, b):
         if len(a) != len(b):
             return -1
-        sume = x+ y
-        result.append(sume)
+        sum = x+ y
+        result.append(sum)
     return result
