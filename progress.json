@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:27:25.194Z",
+  "generated_at": "2026-12-15T05:05:31.111Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -427,6 +427,19 @@
       "last_pushed_at": "2026-12-15T04:27:24.334Z",
       "language": "python",
       "lines": 4
+    },
+    "problem:2854": {
+      "kind": "problem",
+      "id": "2854",
+      "title": "Numerical Derivatives: Forward, Centered and Second Differences",
+      "difficulty": "easy",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/2854",
+      "path": "problems/2854-numerical-derivatives-forward-centered-and-second-differences",
+      "first_solved_at": "2026-12-15T05:05:30.103Z",
+      "last_pushed_at": "2026-12-15T05:05:30.103Z",
+      "language": "python",
+      "lines": 49
     }
   }
 }
