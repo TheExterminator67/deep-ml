@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:15:17.715Z",
+  "generated_at": "2026-12-26T23:23:20.568Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -309,9 +309,9 @@
       "url": "https://www.deep-ml.com/problems/76",
       "path": "problems/0076-calculate-cosine-similarity-between-vectors",
       "first_solved_at": "2026-12-08T00:35:41.422Z",
-      "last_pushed_at": "2026-12-08T00:41:47.002Z",
+      "last_pushed_at": "2026-12-26T23:23:19.251Z",
       "language": "python",
-      "lines": 27
+      "lines": 22
     },
     "math:1": {
       "kind": "math",
